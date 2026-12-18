@@ -235,6 +235,7 @@ def probe_api_key(api_key, timeout=15):
     """
     headers = {
         "Authorization": f"Bearer {api_key}",
+        "X-Pangolinfo-Client-Source": "skill",
         "User-Agent": "Pangolinfo-CLI/2.0",
     }
     try:
@@ -307,6 +308,7 @@ def build_wipo_body(args):
 def call_api(api_key, body, max_retries=3, timeout=120):
     headers = {
         "Authorization": f"Bearer {api_key}",
+        "X-Pangolinfo-Client-Source": "skill",
         "User-Agent": "Pangolinfo-CLI/2.0",
     }
 

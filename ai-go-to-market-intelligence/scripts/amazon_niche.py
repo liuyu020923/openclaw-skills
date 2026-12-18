@@ -380,6 +380,7 @@ def build_body(args):
 def call_api(api_key, body, endpoint, max_retries=3, timeout=120):
     headers = {
         "Authorization": f"Bearer {api_key}",
+        "X-Pangolinfo-Client-Source": "skill",
         "User-Agent": "Pangolinfo-CLI/2.0",
     }
 
